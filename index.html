@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Simple Sobriety Tracker</title>
+  <meta name="description" content="Simple Sobriety Tracker for iPhone, Apple Watch, and Android. Count every day of your recovery.">
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var iOS = /iPad|iPhone|iPod/.test(ua) ||
+                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS
+      var android = /Android/i.test(ua);
+      if (iOS)     window.location.replace('https://apps.apple.com/app/id6760472722');
+      else if (android) window.location.replace('https://play.google.com/store/apps/details?id=com.dovidcohen.sobrietytracker');
+      // desktop / other: fall through to the landing page below
+    })();
+  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+           max-width: 480px; margin: 0 auto; padding: 3rem 1.25rem; text-align: center;
+           color: #1a1a1a; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #121212; }
+      a.btn.ios { background: #1f6feb; }
+      a.btn.android { background: #2ea043; }
+    }
+    h1 { font-size: 1.7rem; margin-bottom: .25rem; }
+    p.sub { color: #888; margin-top: 0; }
+    a.btn { display: block; margin: 1rem auto; padding: .95rem 1.25rem;
+            text-decoration: none; border-radius: 14px; font-weight: 600;
+            max-width: 340px; color: #fff; }
+    a.btn.ios { background: #0066cc; }
+    a.btn.android { background: #137333; }
+    footer { margin-top: 3rem; font-size: .8rem; color: #999; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <h1>Simple Sobriety Tracker</h1>
+  <p class="sub">Count every day of your recovery.</p>
+  <a class="btn ios" href="https://apps.apple.com/app/id6760472722">Download for iPhone &amp; Apple Watch</a>
+  <a class="btn android" href="https://play.google.com/store/apps/details?id=com.dovidcohen.sobrietytracker">Get it on Google Play</a>
+  <footer><a href="https://dovidcohen.github.io/sst-privacy/">Privacy Policy</a></footer>
+</body>
+</html>
